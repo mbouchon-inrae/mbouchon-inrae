@@ -8,4 +8,4 @@ I am Matthieu !
     - (ii) on how to refine calves rearing to make it more acceptable for the consumers while maximizing animal behaviour or ecosystem services
 - 💬 Ask me about cheese quality and climate change ! 
 - 📫 How to reach me: <matthieu.bouchon@inrae.fr>
-- ⚡ Fun fact: I tend to consider myself as an R-addict more than a as a cheese addict... and I eat lots of cheeses ! 🧀
+- ⚡ Fun fact: I tend to consider myself as an R-addict more than as a cheese addict... and I eat lots of cheeses ! 🧀
